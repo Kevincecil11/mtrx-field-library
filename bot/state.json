@@ -689,9 +689,9 @@
  "hour": 8,
  "last_push": "2026-11-30",
  "listener": {
-  "checked_at": "2026-11-30T19:31:15+05:30",
+  "checked_at": "2026-11-30T19:41:46+05:30",
   "mode": "handoff",
-  "run_id": "46432565985"
+  "run_id": "46434376311"
  },
  "log": [
   "2026-11-26 06:42 listener retry: The read operation timed out",
