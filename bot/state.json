@@ -689,8 +689,8 @@
  "hour": 8,
  "last_push": "2026-12-03",
  "listener": {
-  "checked_at": "2026-12-03T08:00:18+05:30",
-  "mode": "long-poll",
+  "checked_at": "2026-12-03T08:04:25+05:30",
+  "mode": "handoff",
   "run_id": "47019374605"
  },
  "log": [
