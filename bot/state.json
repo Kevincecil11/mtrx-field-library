@@ -687,11 +687,11 @@
   }
  },
  "hour": 8,
- "last_push": "2026-12-03",
+ "last_push": "2026-12-04",
  "listener": {
-  "checked_at": "2026-12-04T07:57:19+05:30",
-  "mode": "handoff",
-  "run_id": "47250347521"
+  "checked_at": "2026-12-04T08:00:16+05:30",
+  "mode": "long-poll",
+  "run_id": "47251702203"
  },
  "log": [
   "2026-12-02 06:41 listener retry: getUpdates failed: Bad Gateway",
