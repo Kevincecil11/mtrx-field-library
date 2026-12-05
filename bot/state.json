@@ -689,9 +689,9 @@
  "hour": 8,
  "last_push": "2026-12-05",
  "listener": {
-  "checked_at": "2026-12-05T12:05:37+05:30",
+  "checked_at": "2026-12-05T12:15:58+05:30",
   "mode": "handoff",
-  "run_id": "47488821114"
+  "run_id": "47489736400"
  },
  "log": [
   "2026-12-03 23:54 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
