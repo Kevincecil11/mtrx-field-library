@@ -689,9 +689,9 @@
  "hour": 8,
  "last_push": "2026-12-06",
  "listener": {
-  "checked_at": "2026-12-06T22:37:54+05:30",
+  "checked_at": "2026-12-06T22:48:15+05:30",
   "mode": "handoff",
-  "run_id": "47676172967"
+  "run_id": "47677231722"
  },
  "log": [
   "2026-12-04 22:35 listener retry: <urlopen error [Errno 101] Network is unreachable>",
