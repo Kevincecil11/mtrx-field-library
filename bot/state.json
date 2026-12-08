@@ -689,9 +689,9 @@
  "hour": 8,
  "last_push": "2026-12-08",
  "listener": {
-  "checked_at": "2026-12-08T19:16:01+05:30",
+  "checked_at": "2026-12-08T19:26:35+05:30",
   "mode": "handoff",
-  "run_id": "48071822334"
+  "run_id": "48073742180"
  },
  "log": [
   "2026-12-06 06:50 listener retry: getUpdates failed: Bad Gateway",
