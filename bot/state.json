@@ -689,17 +689,11 @@
  "hour": 8,
  "last_push": "2026-12-11",
  "listener": {
-  "checked_at": "2026-12-11T08:29:43+05:30",
+  "checked_at": "2026-12-11T08:40:04+05:30",
   "mode": "handoff",
-  "run_id": "48701084246"
+  "run_id": "48702428915"
  },
  "log": [
-  "2026-12-10 01:35 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-10 01:36 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-10 01:38 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-10 01:39 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-10 02:10 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-10 06:43 listener retry: getUpdates failed: Bad Gateway",
   "2026-12-10 06:44 listener retry: The read operation timed out",
   "2026-12-10 08:21 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-10 08:27 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
@@ -733,7 +727,13 @@
   "2026-12-11 02:42 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-11 05:01 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-11 06:42 listener retry: getUpdates failed: Bad Gateway",
-  "2026-12-11 06:43 listener retry: The read operation timed out"
+  "2026-12-11 06:43 listener retry: The read operation timed out",
+  "2026-12-11 08:30 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-11 08:32 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-11 08:34 listener retry: <urlopen error [Errno 101] Network is unreachable>",
+  "2026-12-11 08:36 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-11 08:37 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-11 08:39 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
  ],
  "nudged": true,
  "offset": 806113023,
