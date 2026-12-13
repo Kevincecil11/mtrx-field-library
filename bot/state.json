@@ -689,13 +689,11 @@
  "hour": 8,
  "last_push": "2026-12-12",
  "listener": {
-  "checked_at": "2026-12-13T06:41:15+05:30",
+  "checked_at": "2026-12-13T06:51:38+05:30",
   "mode": "handoff",
-  "run_id": "49048767005"
+  "run_id": "49049728123"
  },
  "log": [
-  "2026-12-11 08:36 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-11 08:37 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-11 08:39 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-11 11:31 listener retry: <urlopen error [Errno 101] Network is unreachable>",
   "2026-12-11 11:31 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
@@ -733,7 +731,9 @@
   "2026-12-12 20:43 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-12 22:39 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-13 02:23 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-13 05:33 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
+  "2026-12-13 05:33 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-13 06:42 listener retry: getUpdates failed: Bad Gateway",
+  "2026-12-13 06:43 listener retry: The read operation timed out"
  ],
  "nudged": true,
  "offset": 806113023,
