@@ -689,12 +689,11 @@
  "hour": 8,
  "last_push": "2026-12-22",
  "listener": {
-  "checked_at": "2026-12-23T01:25:33+05:30",
+  "checked_at": "2026-12-23T01:36:07+05:30",
   "mode": "handoff",
-  "run_id": "51152742262"
+  "run_id": "51154954199"
  },
  "log": [
-  "2026-12-22 01:37 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 02:46 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 06:35 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 06:37 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
@@ -733,7 +732,8 @@
   "2026-12-22 20:35 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 20:36 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 21:14 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-22 21:16 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
+  "2026-12-22 21:16 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 01:35 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
  ],
  "nudged": true,
  "offset": 806113023,
