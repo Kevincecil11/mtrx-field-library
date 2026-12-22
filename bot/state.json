@@ -689,17 +689,11 @@
  "hour": 8,
  "last_push": "2026-12-22",
  "listener": {
-  "checked_at": "2026-12-23T04:56:42+05:30",
+  "checked_at": "2026-12-23T05:07:03+05:30",
   "mode": "handoff",
-  "run_id": "51195584846"
+  "run_id": "51196363468"
  },
  "log": [
-  "2026-12-22 06:44 listener retry: getUpdates failed: Bad Gateway",
-  "2026-12-22 06:45 listener retry: The read operation timed out",
-  "2026-12-22 06:46 listener retry: The read operation timed out",
-  "2026-12-22 07:40 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-22 11:08 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-22 11:47 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 11:52 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 11:52 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-22 11:54 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
@@ -733,7 +727,13 @@
   "2026-12-23 01:36 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-23 01:37 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
   "2026-12-23 01:45 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
-  "2026-12-23 02:01 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
+  "2026-12-23 02:01 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 04:59 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 05:01 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 05:03 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 05:03 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 05:04 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
+  "2026-12-23 05:05 listener retry: <urlopen error [Errno 104] Connection reset by peer>"
  ],
  "nudged": true,
  "offset": 806113023,
