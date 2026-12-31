@@ -687,11 +687,11 @@
   }
  },
  "hour": 8,
- "last_push": "2026-12-30",
+ "last_push": "2026-12-31",
  "listener": {
-  "checked_at": "2026-12-31T07:55:14+05:30",
-  "mode": "handoff",
-  "run_id": "52884777437"
+  "checked_at": "2026-12-31T08:00:15+05:30",
+  "mode": "long-poll",
+  "run_id": "52886124659"
  },
  "log": [
   "2026-12-30 15:00 listener retry: <urlopen error [Errno 104] Connection reset by peer>",
